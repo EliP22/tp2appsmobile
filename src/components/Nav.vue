@@ -31,9 +31,6 @@ import Search from './Search.vue';
           <li class="nav-item">
             <RouterLink class="nav-link" to="/favoritos">Favoritos</RouterLink>
           </li>
-          <li class="nav-item">
-            <RouterLink class="nav-link" to="/recomendador">Recomendador IA</RouterLink>
-          </li>
         </ul>
         <Search />
       </div>
